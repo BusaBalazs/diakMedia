@@ -4,13 +4,13 @@ export const DEMO_SCHOOL_ID = 'jedlik-anyos';
 export const schools = [
   {
     id: DEMO_SCHOOL_ID,
-    name: 'Jedlik Ányos Gimnázium',
+    name: 'Lyukasóra Gimnázium',
     city: 'Budapest',
     monogram: 'JÁ',
     color: '#101426',
     publication: {
-      name: 'Jedlik',
-      description: 'A Jedlik Ányos Gimnázium diáklapja: kísérletek, robotok, iskolarádió és minden, ami az iskolában szikrát vet.',
+      name: 'Lyukasóra',
+      description: 'A Lyukasóra Gimnázium diáklapja: kísérletek, robotok, iskolarádió és minden, ami az iskolában szikrát vet.',
     },
   },
 ];

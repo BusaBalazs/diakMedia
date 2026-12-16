@@ -276,7 +276,7 @@ function Header({ theme, onToggleTheme }) {
               </li>
             </ul>
             <p className="mobile-nav__context">
-              Pilot lap: <strong>Jedlik Ányos Gimnázium · Szikra</strong>
+              Pilot lap: <strong>Lyukasóra Gimnázium · Szikra</strong>
             </p>
           </nav>
         </div>

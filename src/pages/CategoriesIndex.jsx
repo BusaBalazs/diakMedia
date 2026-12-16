@@ -29,12 +29,12 @@ export default function CategoriesIndex() {
                 className="sticker sticker--cyan"
                 style={{ "--rot": "2deg" }}
               >
-                Jedlik Ányos Gimnázium
+                Lyukasóra Gimnázium
               </span>
             </p>
             <h1 className="masthead__title">Kategóriák</h1>
             <p className="masthead__desc">
-              A Jedlik Ányos Gimnázium diákjainak bejegyzései témák és
+              A Lyukasóra Gimnázium diákjainak bejegyzései témák és
               tartalomtípusok szerint rendezve. Válassz egy kategóriát, és
               fedezd fel a Szikra tartalmait.
             </p>

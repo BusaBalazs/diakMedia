@@ -1,4 +1,4 @@
-// Short-format content for the Jedlik Ányos Gimnázium pilot publication.
+// Short-format content for the Lyukasóra Gimnázium pilot publication.
 export const summaries = {
   a16: [
     "Egy közös programhoz kell egy ötlet, néhány önkéntes és egy hely.",

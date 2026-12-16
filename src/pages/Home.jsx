@@ -30,19 +30,19 @@ function LandingHero() {
               className="sticker sticker--lime"
               style={{ "--rot": "-4deg" }}
             >
-              Diákok írtak.
+              Több, mint suliújság.
             </span>
             <span
               className="sticker sticker--lime"
               style={{ "--rot": "-2deg" }}
             >
-              Diákoknak.
+              A Mi világunk.
             </span>
             <span
               className="sticker sticker--lime"
               style={{ "--rot": "-3deg" }}
             >
-              — A Jedlik közösségének.
+              A Mi hangunk.
             </span>
           </p>
           <h1 id="hero-title" className="landing-hero__title">
@@ -50,10 +50,7 @@ function LandingHero() {
             {/* <span className="grad">Kíváncsiság.</span>
             <span className="grad">Szikra.</span> */}
           </h1>
-          <p className="landing-hero__lead ">
-            Történetek, kísérletek, vélemények és ötletek a Jedlik Ányos
-            Gimnázium diákjaitól.
-          </p>
+        
           <div className="landing-hero__actions">
             <Link
               to={user ? "/diakjavaslat" : "/belepes?cel=%2Fdiakjavaslat"}

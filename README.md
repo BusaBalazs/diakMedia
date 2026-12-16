@@ -1,6 +1,6 @@
-# DiákMédia: Jedlik pilot
+# DiákMédia: Lyukasóra pilot
 
-A React + Vite pilot of the DiákMédia editorial platform for the Jedlik Ányos Gimnázium.
+A React + Vite pilot of the DiákMédia editorial platform for the Lyukasóra Gimnázium.
 The public site uses the existing landing-page design as the single publication view; separate school themes and multi-school browsing are deferred.
 
 ## Run
@@ -30,7 +30,7 @@ Legacy `/iskola/*` and `/orszagos` links redirect to the pilot homepage.
 
 ## Publication
 
-The only public school in the pilot is the Jedlik Ányos Gimnázium (`jedlik-anyos`); its student publication is Szikra.
+The only public school in the pilot is the Lyukasóra Gimnázium (`jedlik-anyos`); its student publication is Szikra.
 The public homepage, category pages, search and article pages all read published items from the same repository and `content` document shape used by the admin. Local demo articles are seeded in `src/admin/data/devSeed.js` with that same shape; production builds require Firebase configuration and never fall back to demo content.
 
 ## Admin
@@ -65,4 +65,4 @@ letters in sticker texts (the font stack falls back to Montserrat).
 The landing hero uses the supplied background collage (`public/assets/landing-bg.webp`, converted from the PNG).
 Article images are abstract SVG illustrations made for the project (no photographs of real people). To use real artwork, drop files into `public/assets/` and update `src/data/images.js`.
 
-The public pilot and editorial admin share the Jedlik school ID.
+The public pilot and editorial admin share the school ID.
